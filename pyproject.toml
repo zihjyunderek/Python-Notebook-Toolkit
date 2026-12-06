@@ -1,0 +1,27 @@
+[project]
+name = "python-notebook-toolkit"
+version = "0.1.0"
+description = "Notebooks for a first look at a new dataset"
+readme = "README.md"
+requires-python = ">=3.14"
+authors = [{ name = "Zih Jyun Huang (Derek)", email = "derek4953098@gmail.com" }]
+dependencies = [
+    "contextily>=1.7.1",
+    "geopandas>=1.2.1",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pyproj>=3.8.0",
+    "shapely>=2.2.0",
+    "ipykernel>=7.4.0",
+]
+
+[dependency-groups]
+dev = ["ruff>=0.14"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 120
+target-version = "py314"

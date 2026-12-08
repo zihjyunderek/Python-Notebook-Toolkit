@@ -8,9 +8,9 @@ Notebooks for a first look at a new dataset: folder trees, columns, missing valu
 | --- | --- |
 | Run | `uv sync` · open a notebook in `notebooks/` with the project's environment as its kernel |
 | Python | 3.14 via uv — `pyproject.toml` + `uv.lock` |
-| Data | none in the repo; each notebook takes its paths in its first cells |
+| Data | outside the repo; each notebook takes its paths in its first cells |
 | Licence | BSD 3-Clause (`LICENSE.txt`) |
-| Do not touch | the numbered notebook order (`01_` … `09_`) |
+| Read-only | the numbered notebook order (`01_` … `09_`) |
 
 ## Gotchas
 
@@ -19,13 +19,13 @@ Notebooks for a first look at a new dataset: folder trees, columns, missing valu
 
 ## House rules not visible from the code
 
-1. Public repository: no client, employer or personal data, not even in a cell's output.
-2. Ask Derek before deleting data, force-pushing, or sending anything (skill 10 §3).
-3. Agents commit locally; the owner pushes; no pull requests unless asked (skill 03 §5.1).
+1. Public repository: client, employer and personal data stay outside it, cell outputs included.
+2. Derek approves each deletion of data, each force-push, and anything sent (skill 10 §3).
+3. Agents commit locally and the owner pushes; an agent pushes, force-pushes or opens a pull request only when Derek asks in the session (skill 03 §5.1).
 
 ## Skills
 
-Derek's skills are installed on the agent platform and trigger on demand — don't paste their contents here. Master repo: `D:\Github-2026\Derek-skills` (GitHub `zihjyunderek/Derek-skills`). If a needed skill is not installed in this environment, read it from the master repo when accessible; otherwise say so and ask Derek rather than improvising the convention.
+Derek's skills are installed on the agent platform and trigger on demand; this file names skills and their text stays in the skills. Master repo: `D:\Github-2026\Derek-skills` (GitHub `zihjyunderek/Derek-skills`). If a needed skill is not installed in this environment, read it from the master repo when accessible; otherwise say so and ask Derek for the convention.
 
 This file wins over Derek's skills inside this repo; the skills fill what it leaves open.
 

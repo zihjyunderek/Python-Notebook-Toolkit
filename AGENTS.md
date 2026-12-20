@@ -22,6 +22,7 @@ Notebooks for a first look at a new dataset: folder trees, columns, missing valu
 1. Public repository: client, employer and personal data stay outside it, cell outputs included.
 2. Derek approves each deletion of data, each force-push, and anything sent (skill 10 §3).
 3. Agents commit locally and the owner pushes; an agent pushes, force-pushes or opens a pull request only when Derek asks in the session (skill 03 §5.1).
+4. Several agents may work here at once: before the first edit, read `git status --porcelain` and `.git/CLAIMS.md`, claim your paths there, and never commit or overwrite a change you did not make (Derek-skills skill 13 §15). An agent that is not a frontier model, or is unsure, reads `D:\Github-2026\Derek-skills\AGENTS.md` first.
 
 ## Skills
 
